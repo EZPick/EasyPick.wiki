@@ -1,4 +1,4 @@
-#EZ Pick Communication Commandments
+# EZ Pick Communication Commandments
 
 Time to Reply?
 - Answer within 2 Hours or you will face the wrath of George
