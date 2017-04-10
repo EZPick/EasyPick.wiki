@@ -14,7 +14,7 @@
   We want our application to perform the same no matter what platform it is on so that usage of it will be consistent.
 
 # 6. Accessibility
-  Should be accessible to as many people as reasonably possible.
+  Should be accessible to as many people as reasonably possible. Anyone who can access a web page and use a click based interface should be able to use it.
 
 # 7. Maintainablity
   We don't it to break and we want to be able to make changes without significant challenge.
