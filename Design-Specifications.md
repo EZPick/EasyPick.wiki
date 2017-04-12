@@ -8,7 +8,7 @@ Existing services in this space range from deep enterprise solutions such as Mic
 ## Pages 
 
 ### Homepage
-A simple homepage explaining what our service does, with a button to create a meetup. There will be no other functionality here as accessing an existing meetup will require a unique URL that will forward the user to another page. The simplicity of the page and the linear process of setting up a meeting will help keep the service easy to use and straightforward. 
+A simple homepage explaining what our service does, with a button to create a meetup. There will be no other functionality here as accessing an existing meetup will require a unique URL that will forward the user to another page. In this form radio buttons are used to ensure only one location is picked. A grid system is used to allow users to select cells in order to identify which days and times they would be available. The grid system is used because it makes it easier to see and select the available days and times. Checkboxes are used for selecting location features so that the user can pick multiple features if desired. The simplicity of the page and the linear process of setting up a meeting will help keep the service easy to use and straightforward. 
 
 ![](https://github.com/EZPick/EasyPick/blob/master/Home.PNG?raw=true)
 (Home Page)
