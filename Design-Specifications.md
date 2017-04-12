@@ -54,16 +54,14 @@ In the event that a person who was invited did not submit information but was pa
 
 ## Determining Times and Locations
 ### Simple Decision Case
-	Times where there is a clear best time and location would be clearer due to the arrangement of the submitted time schedules. Such a situation would make it easy to pick which time and location is best.
+Times where there is a clear best time and location would be clearer due to the arrangement of the submitted time schedules. Such a situation would make it easy to pick which time and location is best.
 
 ### Case of Many Working Times
-
-	The main goal of Easy Pick is to reduce complexity and overthinking, so if there are many times which work equally well, the tool should still choose just one of them. It should take into account, however, things like buffer time (people most likely prefer meetings they don’t have to rush to).
+The main goal of Easy Pick is to reduce complexity and overthinking, so if there are many times which work equally well, the tool should still choose just one of them. It should take into account, however, things like buffer time (people most likely prefer meetings they don’t have to rush to).
 
 ### Case of Less than 100% Overlap
-
-	Sometimes there will be no possible meeting time that works for everyone. In this case, the algorithm should select one of the best times (which the most people can make) and should make clear that there are some people who the time doesn’t work for. This display should clearly specify who is accounted for and who is not in addition to the general meeting time and destination.
+Sometimes there will be no possible meeting time that works for everyone. In this case, the algorithm should select one of the best times (which the most people can make) and should make clear that there are some people who the time doesn’t work for. This display should clearly specify who is accounted for and who is not in addition to the general meeting time and destination.
 
 ### Mapping Preferences to Locations
-	Although this is a place for potential improvement if this product were to gain wide use, in our MVP there will be some fairly simple mapping from preferences to categories of locations that’s manually created.
+Although this is a place for potential improvement if this product were to gain wide use, in our MVP there will be some fairly simple mapping from preferences to categories of locations that’s manually created.
 
