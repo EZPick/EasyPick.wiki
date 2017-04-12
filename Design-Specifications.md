@@ -36,17 +36,17 @@ At closeout time, the system will send an email to all the participants in the m
 
 ## Design Decisions
 
-###Day-of-week vs. Concrete Dates
+### Day-of-week vs. Concrete Dates
 Sometimes, a group wants to set up a one-time meeting on a specific date (or date range), while other times they want to find a place in their weekly schedule to have recurring meetings. When2Meet allows a creator to choose between these two options.
 
 Although it might add some value to have both, we have decided for the scope of this project to focus on weekly/recurring meetings. We think it is more likely that a location would be predetermined for one-time meetings, and the bigger payoff of scheduling a recurring meeting would make people more likely to use a service like this instead of scheduling it manually.
 
-###User Accounts
+### User Accounts
 Because our tool is intended for people making ad-hoc teams and should have a low initial investment, no account is required to create or respond to an invite. Respondents will be asked to provide an email to uniquely identify them to any who desire to view the event. A list of emails displayed will identify the people who have responded. If the creator of the event chose to send invitations through the application (which has a max of 10 automatic invites), the app can display the emails of those who have not yet responded as well.
 
 This identification by email will allow for better usability when determining who is available. We compared this to another simple ID system using names but we determined that collisions could arise from this. This also allows a participant to redo their schedule input if they so desire, as providing the same email that they used in the initial scheduling would result in the previous data being overwritten.
 
-###Closeout Timing
+### Closeout Timing
 
 There will be a time dictated to be when a created event will stop taking data and will output the determined time and location of the meeting. This will mean that all inputs are accounted for at the time of closeout and everyone who is involved will be able to view the final results at a pre-set time. Anyone who has not filled out the survey by the closeout time will not be included in the decision.
 
