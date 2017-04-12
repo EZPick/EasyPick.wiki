@@ -11,19 +11,25 @@ Existing services in this space range from deep enterprise solutions such as Mic
 A simple homepage explaining what our service does, with a button to create a meetup. There will be no other functionality here as accessing an existing meetup will require a unique URL that will forward the user to another page. The simplicity of the page and the linear process of setting up a meeting will help keep the service easy to use and straightforward. 
 
 ![](https://github.com/EZPick/EasyPick/blob/master/Home.PNG?raw=true)
+(Home Page)
+
 
 ### Create Page
 This page will have a form for setting up the name for the meetup, a close-out time, and a general location (such as UW Campus or The Ave). The schedule page sections for filling in the schedule and location quiz are included. After filling this out, the creator goes onto the Schedule Page.
 
 ![](https://github.com/EZPick/EasyPick/blob/master/Schedule.PNG?raw=true)
+(Create Meeting Page)
+
 
 ### Schedule Page
 On this page, the user fills in their weekly schedule by clicking open time slots in a calendar to mark their availability to travel to the given area. After filling this out, the user proceeds to the Location Quiz.
 
-#### Location Quiz
-Here, the user will fill out a short series of questions regarding meetup location preferences and attributes so that the service can make an informed decision. If the user is the original creator of the meetup, they are then sent to the Send Invites Page.
+#### Schedule & Location Form
+Here, the user will fill out a short series of questions regarding available times, meetup location preferences, and other attributes so that the service can make an informed decision. If the user is the original creator of the meetup, they are then sent to the Send Invites Page.
 
 ![](https://github.com/EZPick/EasyPick/blob/master/Meetup.PNG?raw=true)
+(Time & Location Form Page)
+
 
 ### Send Invites Page
 On this page, the creator gets a confirmation page showing that their meetup has been created, and is given a unique URL to share via the built-in mail service or by manually sharing the link. They also have the option to send the URL via email to a list of up to 10 email addresses. Clicking on this invitation URL will send users to the Meetup Page.
