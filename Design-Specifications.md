@@ -52,4 +52,18 @@ There will be a time dictated to be when a created event will stop taking data a
 
 In the event that a person who was invited did not submit information but was part of a mailing list input to the application, the decision email will still be sent to them as they are still a part of the decision. From this point, if they are no longer participating but remained a part of the list, they can ignore the email.
 
+## Determining Times and Locations
+### Simple Decision Case
+	Times where there is a clear best time and location would be clearer due to the arrangement of the submitted time schedules. Such a situation would make it easy to pick which time and location is best.
+
+### Case of Many Working Times
+
+	The main goal of Easy Pick is to reduce complexity and overthinking, so if there are many times which work equally well, the tool should still choose just one of them. It should take into account, however, things like buffer time (people most likely prefer meetings they don’t have to rush to).
+
+### Case of Less than 100% Overlap
+
+	Sometimes there will be no possible meeting time that works for everyone. In this case, the algorithm should select one of the best times (which the most people can make) and should make clear that there are some people who the time doesn’t work for. This display should clearly specify who is accounted for and who is not in addition to the general meeting time and destination.
+
+### Mapping Preferences to Locations
+	Although this is a place for potential improvement if this product were to gain wide use, in our MVP there will be some fairly simple mapping from preferences to categories of locations that’s manually created.
 
