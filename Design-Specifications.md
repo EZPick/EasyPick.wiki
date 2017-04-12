@@ -16,7 +16,7 @@ A simple homepage explaining what our service does, with a button to create a me
 This page will have a form for setting up the name for the meetup, a close-out time, and a general location (such as UW Campus or The Ave). After filling this out, the creator goes onto the Schedule Page.
 
 ### Schedule Page
-On this page, the user fills in their weekly schedule by clicking open time slots in a calendar to mark their availability to travel to the given area. After filling this out, the user proceeds to the Location Quiz.
+On this page, the user fills in their weekly schedule by clicking open time slots in a calendar to mark their availability to travel to the given area. After filling this out, the user proceeds to the Location Quiz. 
 
 ![](https://github.com/EZPick/EasyPick/blob/master/Schedule.PNG?raw=true)
 
