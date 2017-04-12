@@ -16,12 +16,12 @@ A simple homepage explaining what our service does, with a button to create a me
 This page will have a form for settingI've been checking up o the name for the meetup, a close-out time, and a general location (such as UW Campus or The Ave). After filling this out, the creator goes onto the Schedule Page.
 
 ### Schedule Page
-On this page, the user fills in their weekly schedule by clicking open time slots in a calendar to mark their availability to travel to the given area. After filling this out, the user proceeds to the Location Quiz Page.
+On this page, the user fills in their weekly schedule by clicking open time slots in a calendar to mark their availability to travel to the given area. After filling this out, the user proceeds to the Location Quiz.
+
+#### Location Quiz
+Here, the user will fill out a short series of questions regarding meetup location preferences and attributes so that the service can make an informed decision. If the user is the original creator of the meetup, they are then sent to the Send Invites Page.
 
 ![](https://github.com/EZPick/EasyPick/blob/master/Schedule_Location.PNG)
-
-### Location Quiz Page
-Here, the user will fill out a short series of questions regarding meetup location preferences and attributes so that the service can make an informed decision. If the user is the original creator of the meetup, they are then sent to the Send Invites Page.
 
 ### Send Invites Page
 On this page, the creator gets a confirmation page showing that their meetup has been created, and is given a unique URL to share via the built-in mail service or by manually sharing the link. They also have the option to send the URL via email to a list of up to 10 email addresses. Clicking on this invitation URL will send users to the Meetup Page.
