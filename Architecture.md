@@ -30,7 +30,7 @@ Fields:
 # Controllers
 ## MeetingController
 Creates and retrieves meetings.
-### create
+### /create
 - Input:
     - meeting name (string)
     - closeout time (datetime)
@@ -43,9 +43,10 @@ Creates and retrieves meetings.
     - list of invite emails (email strings)
 - Output:
     - success or fail response
-    - sends invite emails, if applicable
-    - meeting ID, if success
-### get
+    - sends Invite Emails, if applicable
+    - queues job to call DecisionMaker#make decision at closeout time
+    - responds with meeting ID, if success
+### /get
 - Input: 
     - meeting id (int)
 - Output:
@@ -57,8 +58,8 @@ Creates and retrieves meetings.
 
 
 ## ResponseController
-Collects meeting responses.
-### create
+Creates meeting responses out of information posted from the response view.
+### /create
 - Input:
     - name (string)
     - email (string)
@@ -69,12 +70,14 @@ Collects meeting responses.
 
 # Helpers
 ## DecisionMaker
-Determines a location and time for meetings, and notifies their members of the decisions. 
-### send emails
+DecisionMaker is a background worker run on a time schedule to check if it is a meeting's close out/decision time. If it is, it pulls all of the meeting responses from the database associated with the given meeting. Then it determines a location and time for meetings based on point values assigned to various attributes (with ties broken randomly), and notifies their members of the decisions. 
+### make decision
 - Input:
     - a Meeting (which is then used to get Responses)
+    - Meeting Responses
 - Output:
-    - send emails through inline framework email functionality
+    - send Decision Emails through inline framework email functionality
+    - save Decision
 
 # Views
 ## Home
@@ -97,32 +100,33 @@ Presents the meeting creation form to be filled out by the meeting creator.
     - User Email (email string)
     - Invite emails (list of email strings)
 - Output : 
-    - Posts data to the MeetingController
+    - Posts data to MeetingController#create
 - Includes Subview Components: Schedule, Location, Send Invites Popup
 
 ## Respond
-Presents a response form for users to fill out and join the meeting with.
+Presents a response form for users to fill out and join the meeting with. Responses are posted to the ResponseController to be created into meeting response objects. 
 ### submit
-- Input: 
+- Input:
     - User First Name (string)
     - User Last Name (string)
     - User Email (email string)
-- Output: 
-    - Posts data to the Meeting Controller
+- Output:
+    - Posts data to ResponseController#create
 - Includes Subview Components: Schedule, Location
 
 ## Meeting
-Present a list of users who have responded so far and a link to the Respond page.
+Present a list of users who have responded so far and a link to the Respond page. Uses MeetingController#get to retrieve this information.
 
+# Emails
 ## Decision Email
-Show the time and location decided upon for the meeting, as well as a link to the Meeting page.
+Show the time and location decided upon for the meeting, as well as a link to the Meeting page. This gets information from the DecisionHelper.
 
 ## Invite Email
-Show information about the meeting and provide a link for the user to respond to the invite.
+Show information about the meeting and provide a link for the user to respond to the invite. This email receives information from the MeetingController#create which sends inline emails. 
 
 # Subview Components
 ## Schedule
-Schedule shows a calendar list of days and 30 minute time chunks that are selectable by the user. Selected time frames are posted in a custom string format with the form post in the parent view.
+Schedule shows the days in a week and 30 minute time chunks that are selectable by the user. Selected time frames are posted in a list of custom datetime strings with the form post in the parent view. The form of the datetime string will be the weekday (M-F) and the start time of the 30 minute time chunk.
 
 ### value
 - Output:
