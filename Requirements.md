@@ -13,8 +13,8 @@
 ### Create Event Page
 - Users must be able to type a name for the event
 - Users must be able to select a closing date & time when the meeting time & place will be decided
-- Users can select a general location by searching on a map **We decided to use drag and drop instead of address search because it's a better experience**
-    - Users are told that a meeting will be found within a mile of their location **We actually allow the user to choose the radius themselves**
+- Users can select a general location by searching on a map **NOTE: We decided to use drag and drop instead of address search because it's a better experience**
+    - Users are told that a meeting will be found within a mile of their location **NOTE: We actually allow the user to choose the radius themselves**
 - Users must be able to set the duration of the meeting
     - These intervals should be in 30 minute increments
 - Entering a meeting name, closing date & time, a general location, and a meeting duration should be mandatory for confirming the event and proceeding forward in the process
@@ -24,8 +24,8 @@
 - After submission, the user must be presented with the Send Invites pop-up
 
 ### Schedule module
-- Users should be informed of which meeting they are filling out a form for, through text at the top of the page with the meeting name **This requirement is actually part of the Respond page**
-- Users should also be informed of where the general location of the meeting is **This requirement is actually part of the Respond page**
+- Users should be informed of which meeting they are filling out a form for, through text at the top of the page with the meeting name **NOTE: This requirement is actually part of the Respond page**
+- Users should also be informed of where the general location of the meeting is **NOTE: This requirement is actually part of the Respond page**
 - Users must be able to view an abstract calendar week (no concrete dates, just weekday names) that has clearly selectable times
 - Users must be able to toggle availability on times and days down to the half hour
 - Users must be able to enter their name & email which will be associated with their schedule
